@@ -1,5 +1,5 @@
 {
-  "name": "omnifocus-mcp",
+  "name": "@iflow-mcp/omnifocus-mcp",
   "type": "module",
   "version": "1.2.3",
   "description": "Model Context Protocol (MCP) server that integrates with OmniFocus for AI assistant interaction",
